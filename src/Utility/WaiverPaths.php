@@ -5,7 +5,7 @@ namespace Sportic\Waiver\Utility;
 class WaiverPaths
 {
     protected const PATH_BUNDLE = '/Bundle';
-    protected const PATH_RESOURCES = self::PATH_BUNDLE . '/resources';
+    protected const PATH_RESOURCES = '/resources';
     protected const PATH_ASSETS = self::PATH_RESOURCES . '/assets';
     protected const PATH_IMAGES = self::PATH_ASSETS . '/images';
 

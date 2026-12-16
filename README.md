@@ -3,6 +3,9 @@
 Templates
 waivers
 
+Package views, translations, and assets live in `resources/`. Views use Bootstrap 5
+classes and expect the host application to provide Bootstrap 5 CSS.
+
 #### INSPIRATION
 * https://github.com/TIPOFF/waivers
 * https://github.com/christohill/waiverforever-api-php/blob/master/src/WaiverForever.php
