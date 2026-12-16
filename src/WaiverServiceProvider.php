@@ -4,6 +4,7 @@ namespace Sportic\Waiver;
 
 use ByTIC\PackageBase\BaseBootableServiceProvider;
 use Sportic\Waiver\Utility\PackageConfig;
+use Sportic\Waiver\Utility\WaiverPaths;
 
 /**
  * Class NewsletterServiceProvider
@@ -24,7 +25,7 @@ class WaiverServiceProvider extends BaseBootableServiceProvider
     }
     protected function translationsPath(): string
     {
-        return __DIR__ . '/Bundle/Resources/lang/';
+        return WaiverPaths::resources('/lang/');
     }
 
 }
