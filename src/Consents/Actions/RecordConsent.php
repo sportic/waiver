@@ -2,6 +2,7 @@
 
 namespace Sportic\Waiver\Consents\Actions;
 
+use Nip\Http\Request\PsrRequest;
 use Sportic\Waiver\Consents\Models\WaiverConsent;
 use Sportic\Waiver\Contents\Models\WaiverContent;
 use Sportic\Waiver\Devices\Actions\Create\FindOrCreateDevice;
@@ -44,9 +45,9 @@ class RecordConsent
         return $this;
     }
 
-    public function withRequest(Request $request): static
+    public function withRequest(Request|PsrRequest $request): static
     {
-        $this->request = $request;
+        $this->request = $request instanceof PsrRequest ? $request->getSymfonyRequest() : $request;
         return $this;
     }
 
